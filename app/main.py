@@ -13,6 +13,8 @@ from app.routers import proveedores
 from app.routers import kardex
 from app.routers import licencia
 
+import utils.transport
+import utils.session
 # --- CREACIÓN DE TABLAS EN LA BASE DE DATOS ---
 @asynccontextmanager
 async def lifespan(app: FastAPI):
